@@ -1,3 +1,6 @@
+//- Time: \(O(N \times K\log K)\)
+//- Space: \(O(N \times K)\)
+
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
 
